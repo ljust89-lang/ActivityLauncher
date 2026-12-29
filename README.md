@@ -1,3 +1,4 @@
+
 [![Debug Build](https://github.com/ActivityLauncher/ActivityLauncher/actions/workflows/android-master.yml/badge.svg)](https://github.com/orgs/ActivityLauncher/repositories)
 [![Discord](https://img.shields.io/badge/Discord-Join%20our%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/gzEugJBNMr)
 
